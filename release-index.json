@@ -1,0 +1,15 @@
+{
+  "repository_name_candidate": "terramaster-lyrion-music-server",
+  "release_tag": "v1.0.0",
+  "status": "prepared_locally_not_pushed",
+  "artifacts": [
+    {"name":"lyrion-extra-tnas_1.0.0.tar.gz","platform":"x86_64","sha256":"fa982192105b82f2822505d5f67370f0eb5deb3c5bf9f92ab06173859b09b136"},
+    {"name":"lyrion-extra-tnas-arm64_1.0.0.tar.gz","platform":"aarch64","sha256":"fd4fd542f560b5f14fa330ad2a2d6459a9509b963ff3caeca5a2c6f49b82bb4f"}
+  ],
+  "evidence": [
+    "../extra100-lyrion-dual-runtime-evidence-20261204.json",
+    "../extra100-lyrion-official-tool-validation-20261204.json",
+    "../extra100-lyrion-package-manifest-20261204.json"
+  ],
+  "terramaster_submission_status": "offline_only_not_submitted"
+}
